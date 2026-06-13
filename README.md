@@ -23,10 +23,10 @@ publik untuk pengunjung.
 ## Cara Menjalankan Aplikasi
 
 1. Clone repositori ini
-   git clone https://github.com/hafizfiqul/aplikasi-blog-240605110153.git
+   git clone https://github.com/lenathea913/aplikasi-blog-240605110150.git
 
 2. Masuk ke folder proyek
-   cd aplikasi-blog-240605110153-main
+   cd aplikasi-blog
 
 3. Install dependencies
    composer install
@@ -38,7 +38,7 @@ publik untuk pengunjung.
    php artisan key:generate
 
 6. Sesuaikan konfigurasi database di file .env
-   DB_DATABASE=db_blog_240605110153
+   DB_DATABASE=db_blog
    DB_USERNAME=root
    DB_PASSWORD=
 
